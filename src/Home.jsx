@@ -1,7 +1,7 @@
 export default function Home() {
   return (
     <div className="container">
-      <h1>Welcome to iShowPagespeed</h1>
+      <h1>Welcome to pagespeedAutomation</h1>
       <p>Generate PageSpeed metrics reports for multiple URLs and export them to Excel.</p>
       <div className="features">
         <h2>Features</h2>

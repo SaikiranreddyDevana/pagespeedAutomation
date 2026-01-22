@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 function Home() {
   return (
     <div className="container">
-      <h1>Welcome to Ishowpagespeed</h1>
+      <h1>Welcome to pagespeedAutomation</h1>
       <p>Your all-in-one tool for PageSpeed analysis and Core Web Vitals optimization.</p>
       <div className="features">
         <Link to="/report-generator" className="feature-card">

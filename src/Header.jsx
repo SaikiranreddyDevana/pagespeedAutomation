@@ -17,7 +17,7 @@ export default function Header() {
   const [open, setOpen] = useState(false);
   return (
     <header className="main-header">
-      <div className="header-title">Ishowpagespeed</div>
+      <div className="header-title">pagespeedAutomation</div>
       <nav className={`header-nav ${open ? 'open' : ''}`}>
         <ul>
           {MENU_ITEMS.map(item => (

@@ -8,7 +8,7 @@ import TTFB from '../TTFB';
 import LearnMore from '../LearnMore';
 
 // Base path for GitHub Pages
-export const BASE_PATH = '/Ishowpagespeed';
+export const BASE_PATH = '/pagespeedAutomation';
 
 // Define all application routes here
 export const routes = [

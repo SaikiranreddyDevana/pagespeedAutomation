@@ -31,7 +31,7 @@ export default function Document() {
       <footer className="footer">
         <div className="container">
           <div className="footer-content">
-            <p>&copy; {new Date().getFullYear()} iShowPagespeed. All rights reserved.</p>
+            <p>&copy; {new Date().getFullYear()} pagespeedAutomation. All rights reserved.</p>
             <div className="footer-links">
               <a href="https://github.com/saikiranreddy2000/Ishowpagespeed" target="_blank" rel="noopener noreferrer">GitHub</a>
               <span className="separator">|</span>
